@@ -84,7 +84,7 @@ Ticari lisans, satın alma, özelleştirme ya da "bu kullanım ticari mi?" sorus
 için:
 
 - **GitHub:** [github.com/FlyerFukas](https://github.com/FlyerFukas); depoda
-  bir [issue](https://github.com/FlyerFukas/rafradar/issues) açabilirsiniz
+  bir [issue](https://github.com/FlyerFukas/rafradar-kod/issues) açabilirsiniz
   (gizli konular için doğrudan mesaj tercih edin)
 - **LinkedIn:** [linkedin.com/in/furkanakduman](https://www.linkedin.com/in/furkanakduman/): gizli tutulması gereken konular için doğrudan mesaj
 

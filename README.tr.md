@@ -5,7 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![Veri](https://img.shields.io/badge/Veri-Trendyol%20%2B%20N11-f27a1a.svg)](#mimari)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#gereksinimler)
-[![testler](https://github.com/FlyerFukas/rafradar/actions/workflows/testler.yml/badge.svg)](https://github.com/FlyerFukas/rafradar/actions/workflows/testler.yml)
+[![testler](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml/badge.svg)](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml)
 
 **Bir markanın e-ticaret arama sonuçlarındaki görünürlüğünü ölçen dijital raf denetim aracı.**
 
@@ -93,8 +93,8 @@ yazılır.
 ## Hızlı başlangıç
 
 ```bash
-git clone https://github.com/FlyerFukas/rafradar.git
-cd rafradar
+git clone https://github.com/FlyerFukas/rafradar-kod.git
+cd rafradar-kod
 py -m pip install -r requirements.txt
 cp yapilandirma/ornek-takviye.json yapilandirma/aktif.json
 ```
