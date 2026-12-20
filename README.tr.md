@@ -2,7 +2,7 @@
 
 [![Lisans: PolyForm Noncommercial](https://img.shields.io/badge/Lisans-PolyForm%20Noncommercial-blue.svg)](LICENSE)
 [![Ticari kullanım: lisans gerekir](https://img.shields.io/badge/Ticari%20kullan%C4%B1m-lisans%20gerekir-critical.svg)](COMMERCIAL.md)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![Veri](https://img.shields.io/badge/Veri-Trendyol%20%2B%20N11-f27a1a.svg)](#mimari)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#gereksinimler)
 [![testler](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml/badge.svg)](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml)
@@ -262,7 +262,7 @@ tarama yapıp panoyu yeniden üretmeyi unutursanız uyarır.
 
 ## Gereksinimler
 
-- Python 3.9+
+- Python 3.11+
 - `requests`, `beautifulsoup4`
 - PDF çıktısı için Chrome veya Edge (sistemde kuruluysa otomatik bulunur)
 - Trendyol kanalı için [Firecrawl CLI](https://firecrawl.dev) (N11 için gerekmez)

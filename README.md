@@ -4,7 +4,7 @@
 
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg)](LICENSE)
 [![Commercial use: license required](https://img.shields.io/badge/Commercial%20use-license%20required-critical.svg)](COMMERCIAL.md)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![Data](https://img.shields.io/badge/Data-Trendyol%20%2B%20N11-f27a1a.svg)](#channels)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#requirements)
 [![tests](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml/badge.svg)](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml)
@@ -257,7 +257,7 @@ step it depends on and warns when something needs rebuilding.
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.11+
 - `requests`, `beautifulsoup4`
 - Chrome or Edge for PDF output (found automatically if installed)
 - [Firecrawl CLI](https://firecrawl.dev) for the Trendyol channel (N11 needs nothing)
