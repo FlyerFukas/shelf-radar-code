@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# RafRadar - https://github.com/FlyerFukas/rafradar
+# RafRadar - https://github.com/FlyerFukas/shelf-radar
 # Copyright (c) 2026 Furkan Akduman. Dual-licensed: free for noncommercial use
 # under PolyForm Noncommercial 1.0.0 (LICENSE); commercial use requires a
 # separate paid license (COMMERCIAL.md).

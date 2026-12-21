@@ -5,7 +5,7 @@
 If you find a security issue in RafRadar, please report it privately rather than
 opening a public issue.
 
-- Open a [private security advisory](https://github.com/FlyerFukas/rafradar-kod/security/advisories/new)
+- Open a [private security advisory](https://github.com/FlyerFukas/shelf-radar-code/security/advisories/new)
   on this repository, or
 - contact the maintainer through the GitHub profile [@FlyerFukas](https://github.com/FlyerFukas)
 

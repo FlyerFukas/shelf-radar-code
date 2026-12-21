@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![Data](https://img.shields.io/badge/Data-Trendyol%20%2B%20N11-f27a1a.svg)](#channels)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#requirements)
-[![tests](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml/badge.svg)](https://github.com/FlyerFukas/rafradar-kod/actions/workflows/testler.yml)
+[![tests](https://github.com/FlyerFukas/shelf-radar-code/actions/workflows/testler.yml/badge.svg)](https://github.com/FlyerFukas/shelf-radar-code/actions/workflows/testler.yml)
 
 **Digital shelf audit for e-commerce search results.** Retail teams measure the
 physical shelf: is the product there, is it at eye level, how much space does it
@@ -109,8 +109,8 @@ Plus three things a plain rank check misses:
 ## Quick start
 
 ```bash
-git clone https://github.com/FlyerFukas/rafradar-kod.git
-cd rafradar-kod
+git clone https://github.com/FlyerFukas/shelf-radar-code.git
+cd shelf-radar-code
 py -m pip install -r requirements.txt
 cp yapilandirma/ornek-takviye.json yapilandirma/aktif.json
 py src/panel.py
