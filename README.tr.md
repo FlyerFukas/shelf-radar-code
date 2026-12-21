@@ -1,5 +1,9 @@
 # RafRadar
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Marka adıyla aramada 72 ürünü çıkıyor, multivitamin aramasının 36 sonucunda hiçbiri yok" width="100%">
+</p>
+
 [![Lisans: PolyForm Noncommercial](https://img.shields.io/badge/Lisans-PolyForm%20Noncommercial-blue.svg)](LICENSE)
 [![Ticari kullanım: lisans gerekir](https://img.shields.io/badge/Ticari%20kullan%C4%B1m-lisans%20gerekir-critical.svg)](COMMERCIAL.md)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
